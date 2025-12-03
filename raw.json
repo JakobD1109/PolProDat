@@ -1,0 +1,643 @@
+{
+  "Basisdaten": {
+    "BGBl": "I 2009, S. 3822",
+    "IdentNrs": {
+      "BR": "714/09",
+      "BT": "XVI/0612"
+    },
+    "Titel": "Gesetz zur Umsetzung der Grundgesetzänderungen für die Ratifizierung des Vertrags von Lissabon"
+  },
+  "BeteiligteA": {
+    "BR": [],
+    "BT": [
+      {
+        "Abkürzung": "AfEU",
+        "Bezeichnung": "Ausschuss für die Angelegenheiten der Europäischen Union",
+        "Kürzel": "21.",
+        "Rolle": "Federführend"
+      },
+      {
+        "Abkürzung": "AfWIuG",
+        "Bezeichnung": "Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung",
+        "Kürzel": "1.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AuswA",
+        "Bezeichnung": "Auswärtiger Ausschuss",
+        "Kürzel": "3.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "InnenA",
+        "Bezeichnung": "Innenausschuss",
+        "Kürzel": "4.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "RechtsA",
+        "Bezeichnung": "Rechtsausschuss",
+        "Kürzel": "6.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "FinanzA",
+        "Bezeichnung": "Finanzausschuss",
+        "Kürzel": "7.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "HaushA",
+        "Bezeichnung": "Haushaltsausschuss",
+        "Kürzel": "8.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AfWi",
+        "Bezeichnung": "Ausschuss für Wirtschaft und Technologie",
+        "Kürzel": "9.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AfELV",
+        "Bezeichnung": "Ausschuss für Ernährung, Landwirtschaft und Verbraucherschutz",
+        "Kürzel": "10.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AfArbSoz",
+        "Bezeichnung": "Ausschuss für Arbeit und Soziales",
+        "Kürzel": "11.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AfFSFJ",
+        "Bezeichnung": "Ausschuss für Familie, Senioren, Frauen und Jugend",
+        "Kürzel": "13.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AfUmwelt",
+        "Bezeichnung": "Ausschuss für Umwelt, Naturschutz und Reaktorsicherheit",
+        "Kürzel": "16.",
+        "Rolle": "Beratend"
+      },
+      {
+        "Abkürzung": "AWZ",
+        "Bezeichnung": "Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung",
+        "Kürzel": "19.",
+        "Rolle": "Beratend"
+      }
+    ]
+  },
+  "Gesetzesmaterial": [
+    {
+      "Organ": "BT",
+      "lfdNrs": [
+        {
+          "D/P": "16/13924",
+          "Datum": "21. August 2009",
+          "K/V": "CDU/CSU\nSPD\nFDP\nBÜNDNIS 90/DIE GRÜNEN",
+          "Laufende Nummer": 1,
+          "T/D/E": "Gesetzentwurf\nEntwurf eines Gesetzes zur Umsetzung der Grundgesetzänderungen für die\nRatifizierung des Vertrags von Lissabon",
+          "entries": [
+            {
+              "D/P": "2 BvF 1/71",
+              "Datum": "26. Juli 1972",
+              "K/V": "Bundesverfassungsgericht",
+              "T/D/E": "Urteil des Zweiten Senats"
+            },
+            {
+              "D/P": "2 BvL 9/75",
+              "Datum": "23. März 1977",
+              "K/V": "Bundesverfassungsgericht",
+              "T/D/E": "Beschluss des Zweiten Senats"
+            },
+            {
+              "D/P": "2 BvE 2/08\n2 BvE 5/08\n2 BvR 1010/08\n2 BvR 1022/08\n2 BvR 1259/08\n2 BvR 182/09",
+              "Datum": "30. Juni 2009",
+              "K/V": "Bundesverfassungsgericht",
+              "T/D/E": "Urteil des Zweiten Senats\nAnmerkung des Parlamentsarchivs:\nentspricht zugleich 16(21)888a und 16(21)888b"
+            }
+          ]
+        },
+        {
+          "D/P": "232. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Deutscher Bundestag",
+          "Laufende Nummer": 2,
+          "T/D/E": "Stenografischer Bericht\nErste Beratung\nAusschussüberweisung:\nFederführend:\nAusschuss für die Angelegenheiten der Europäischen Union\nMitberatend:\nAusschuss für Wahlprüfung, Immunität und Geschäftsordnung\nAuswärtiger Ausschuss\nInnenausschuss\nRechtsausschuss\nFinanzausschuss\nHaushaltsausschuss\nAusschuss für Wirtschaft und Technologie\nAusschuss für Ernährung, Landwirtschaft und Verbraucherschutz\nAusschuss für Arbeit und Soziales\nAusschuss für Familie, Senioren, Frauen und Jugend\nAusschuss für Umwelt, Naturschutz und Reaktorsicherheit\nAusschuss für wirtschaftliche Zusammenarbeit und Entwicklung",
+          "entries": []
+        },
+        {
+          "D/P": "232. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Deutscher Bundestag",
+          "Laufende Nummer": 3,
+          "T/D/E": "Amtliches Protokoll\nErste Beratung",
+          "entries": []
+        }
+      ]
+    },
+    {
+      "Organ": "BT-Ausschuss",
+      "lfdNrs": [
+        {
+          "D/P": "57. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung\n- Geschäftsordnungsangelegenheiten -",
+          "Laufende Nummer": 4,
+          "T/D/E": "Beratung und Beschluss, eine schriftliche Abstimmung gemäß § 72 GO-BT\ndurchzuführen",
+          "entries": [
+            {
+              "D/P": "16-G-35",
+              "Datum": "21. August 2009",
+              "K/V": "Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung",
+              "T/D/E": "Informationen zum wesentlichen Änderungsbedarf in der Geschäftsordnung\ndurch den Gesetzentwurf"
+            },
+            {
+              "D/P": "",
+              "Datum": "26. August 2009",
+              "K/V": "Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung",
+              "T/D/E": "Anlage zum Protokoll:\nBeschluss über den Ablauf zum Verfahren nach § 72 GO-BT"
+            }
+          ]
+        },
+        {
+          "D/P": "",
+          "Datum": "26. Aug. - 3. Sep. 2009",
+          "K/V": "Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung",
+          "Laufende Nummer": 5,
+          "T/D/E": "Schreiben zur Abstimmung über die Mitberatungsvoten zu den\nGesetzentwürfen 16/13923 (siehe GesDok XVI/0601), 16/13924, 16/13925\n(siehe GesDok XVI/0602), 16/13926 (siehe GesDok XVI/0603) und 16/13928\n(siehe GesDok XVI/1113) durch eine schriftliche Abstimmung gemäß\n§ 72 GO-BT\nAnmerkung des Parlamentsarchivs:\nenthält 16(21)964",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "ohne Datum",
+          "K/V": "Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung",
+          "Laufende Nummer": 6,
+          "T/D/E": "Mitberatende Stellungnahme:\nAnnahme des Gesetzentwurfs in der Fassung des Änderungsantrags der\nFraktionen CDU/CSU und SPD (siehe lfd Nr. 032.02)",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "3. - 4. Sep. 2009",
+              "K/V": "diverse Abgeordnete der Fraktionen CDU/CSU, SPD, FDP und BÜNDNIS\n90/DIE GRÜNEN",
+              "T/D/E": "Antwortschreiben auf die schriftliche Abstimmung nach § 72 GO-BT"
+            }
+          ]
+        },
+        {
+          "D/P": "94. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Auswärtiger Ausschuss",
+          "Laufende Nummer": 7,
+          "T/D/E": "Anberatung und Vertagung der Abstimmung;\nAnnahme eines Antrags der Fraktion BÜNDNIS 90/DIE GRÜNEN auf\nVertagung der abschließenden Abstimmung",
+          "entries": []
+        },
+        {
+          "D/P": "95. Sitzung",
+          "Datum": "2. September 2009",
+          "K/V": "Auswärtiger Ausschuss",
+          "Laufende Nummer": 8,
+          "T/D/E": "Weiterberatung und Beschlussfassung:\nZustimmung zum Gesetzentwurf",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "2. September 2009",
+          "K/V": "Auswärtiger Ausschuss",
+          "Laufende Nummer": 9,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "28. August 2009",
+          "K/V": "Innenausschuss",
+          "Laufende Nummer": 10,
+          "T/D/E": "Schriftliche Abstimmung gemäß § 72 GO-BT",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "1. September 2009",
+          "K/V": "Innenausschuss",
+          "Laufende Nummer": 11,
+          "T/D/E": "Mitberatende Stellungnahme:\nZustimmung zum Gesetzentwurf",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "31. Aug. - 1. Sep. 2009",
+              "K/V": "CDU/CSU im Innenausschuss",
+              "T/D/E": "SPD im Innenausschuss\nFDP im Innenausschuss\nBÜNDNIS 90/DIE GRÜNEN im Innenausschuss\nDIE LINKE. im Innenausschuss\nAntwortschreiben auf die schriftliche Abstimmung gemäß § 72 GO-BT"
+            }
+          ]
+        },
+        {
+          "D/P": "149. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Rechtsausschuss",
+          "Laufende Nummer": 12,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs vorbehaltlich sich aus der öffentlichen\nAnhörung ergebender Änderungsanträge",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "1. - 4. Sep. 2009",
+              "K/V": "Rechtsausschuss\nDIE LINKE.",
+              "T/D/E": "Schriftwechsel zu einer möglichen Einberufung einer Sondersitzung sowie\nAuszug aus dem Handbuch für die Parlamentarische Praxis"
+            }
+          ]
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Rechtsausschuss",
+          "Laufende Nummer": 13,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "138. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Finanzausschuss",
+          "Laufende Nummer": 14,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "21. August 2009",
+              "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union",
+              "T/D/E": "Einladungsschreiben für die öffentliche Anhörung sowie Liste der\nSachverständigen"
+            }
+          ]
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Finanzausschuss",
+          "Laufende Nummer": 15,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "106. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Haushaltsausschuss",
+          "Laufende Nummer": 16,
+          "T/D/E": "Beratung und Beschluss, eine schriftliche Abstimmung gemäß § 72 GO-BT\ndurchzuführen",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "1. September 2009",
+          "K/V": "Haushaltsausschuss",
+          "Laufende Nummer": 17,
+          "T/D/E": "Mitberatende Stellungnahme:\nZustimmung zum Gesetzentwurf",
+          "entries": []
+        },
+        {
+          "D/P": "100. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Wirtschaft und Technologie",
+          "Laufende Nummer": 18,
+          "T/D/E": "Beratung und Beschluss, eine schriftliche Abstimmung gemäß § 72 GO-BT\ndurchzuführen;\nAblehnung eines Antrags der Fraktion DIE LINKE. auf Vertagung und\nDurchführung einer außerordentlichen Ausschusssitzung vor dem\n2. September 2009",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Wirtschaft und Technologie",
+          "Laufende Nummer": 19,
+          "T/D/E": "Mitberatende Stellungnahme:\nAnnahme des Gesetzentwurfs mit Änderungen (siehe lfd. Nr. 032.02)",
+          "entries": []
+        },
+        {
+          "D/P": "111. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Ernährung, Landwirtschaft und Verbraucherschutz",
+          "Laufende Nummer": 20,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs;\nAblehnung eines Antrags der Fraktion DIE LINKE. auf Vertagung der Beratung",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Ernährung, Landwirtschaft und Verbraucherschutz",
+          "Laufende Nummer": 21,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "131. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Arbeit und Soziales",
+          "Laufende Nummer": 22,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Arbeit und Soziales",
+          "Laufende Nummer": 23,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "94. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Familie, Senioren, Frauen und Jugend",
+          "Laufende Nummer": 24,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Familie, Senioren, Frauen und Jugend",
+          "Laufende Nummer": 25,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "95. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Umwelt, Naturschutz und Reaktorsicherheit",
+          "Laufende Nummer": 26,
+          "T/D/E": "Beschlussfassung:\nAnnahme des Gesetzentwurfs",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für Umwelt, Naturschutz und Reaktorsicherheit",
+          "Laufende Nummer": 27,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "94. Sitzung",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung",
+          "Laufende Nummer": 28,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs",
+          "entries": []
+        },
+        {
+          "D/P": "",
+          "Datum": "26. August 2009",
+          "K/V": "Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung",
+          "Laufende Nummer": 29,
+          "T/D/E": "Mitberatende Stellungnahme",
+          "entries": []
+        },
+        {
+          "D/P": "89. Sitzung",
+          "Datum": "1. Juli 2009",
+          "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union",
+          "Laufende Nummer": 30,
+          "T/D/E": "Beratung zum Urteil des Bundesverfassungsgerichts zum \"Lissabon-Vertrag\"\n(siehe lfd. Nr. 001.03)",
+          "entries": [
+            {
+              "D/P": "16(21)890",
+              "Datum": "1. Juli 2009",
+              "K/V": "Prof. Dr. Franz Mayer",
+              "T/D/E": "Informationen zur \"Integrationsverantwortung\" des Deutschen Bundestages\nnach dem Urteil zum Vertrag von Lissabon"
+            },
+            {
+              "D/P": "16(21)891",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. Dr. h. c. Ingolf Pernice,\nHumboldt-Universität zu Berlin",
+              "T/D/E": "Erste Auswertung des Urteils zum Vertrag von Lissabon"
+            }
+          ]
+        },
+        {
+          "D/P": "90. Sitzung",
+          "Datum": "26. - 27. Aug. 2009",
+          "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union",
+          "Laufende Nummer": 31,
+          "T/D/E": "Gemeinsame öffentliche Anhörung mit dem Ausschuss für Fragen der\nEuropäischen Union des Bundesrates zu den Gesetzentwürfen 16/13923\n(siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe auch\nGesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und 16/13928\n(siehe auch GesDok XVI/1113)",
+          "entries": [
+            {
+              "D/P": "16(21)914 (neu)",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. Armin von Bogdandy,\nMax-Planck-Institut für ausländisches öffentliches Recht und Völkerrecht",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats"
+            },
+            {
+              "D/P": "16(21)912",
+              "Datum": "25. August 2009",
+              "K/V": "Prof. Dr. Christian Calliess,\nFreie Universität Berlin",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)904",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. Christian Hillgruber,\nRheinische Friedrich-Wilhelms-Universität Bonn",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)913",
+              "Datum": "ohne Datum",
+              "K/V": "Dr. rer. soz. Andreas Maurer,\nStiftung Wissenschaft und Politik",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)916",
+              "Datum": "25. August 2009",
+              "K/V": "Prof. Dr. Franz C. Mayer,\nFakultät für Rechtswissenschaft an der Universität Bielefeld",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)910",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. Dietrich Murswiek,\nUniversität Freiburg",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)915",
+              "Datum": "25. August 2009",
+              "K/V": "Prof. Dr. Dr. h. c. Ingolf Pernice,\nHumboldt-Universität zu Berlin",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)905",
+              "Datum": "24. August 2009",
+              "K/V": "Prof. Dr. Adelheid Puttler,\nJuristische Fakultät an der Ruhr-Universität Bochum",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)908",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. Matthias Ruffert,\nFriedrich-Schiller-Universität Jena",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)909",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. jur. Jürgen Schwarze,\nAlbert-Ludwigs-Universität Freiburg",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetzentwür-\nfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe auch\nGesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und 16/13928\n(siehe auch GesDok XVI/1113)"
+            },
+            {
+              "D/P": "16(21)911",
+              "Datum": "ohne Datum",
+              "K/V": "Prof. Dr. jur. Rudolf Streinz,\nLudwig-Maximilians-Universität München",
+              "T/D/E": "Anlage zum Protokoll:\nStellungnahme zur gemeinsamen öffentlichen Anhörung der Europa-\nAusschüsse des Deutschen Bundestags und Bundesrats zu den Gesetz-\nentwürfen 16/13923 (siehe auch GesDok XVI/0601), 16/13924, 16/13925 (siehe\nauch GesDok XVI/0602), 16/13926 (siehe auch GesDok XVI/0603) und\n16/13928 (siehe auch GesDok XVI/1113)"
+            }
+          ]
+        },
+        {
+          "D/P": "91. Sitzung",
+          "Datum": "2. September 2009",
+          "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union",
+          "Laufende Nummer": 32,
+          "T/D/E": "Beratung und Beschlussfassung:\nAnnahme des Gesetzentwurfs in der Fassung des Änderungsantrags der\nFraktionen CDU/CSU und SPD (siehe lfd. Nr. 032.02);\nAnnahme des Änderungsantrags eines Abgeordneten der Fraktion CDU/CSU\nzur Begründung des Gesetzentwurfs (siehe lfd. Nr. 032.01);\nErledigterklärung des textgleichen Änderungsantrags der Fraktionen CDU/CSU\nund SPD (siehe lfd. Nr. 032.03);\nAblehnung eines Geschäftsordnungsantrags der Fraktion DIE LINKE. auf\nVertagung der Beschlussfassung",
+          "entries": [
+            {
+              "D/P": "16(21)943",
+              "Datum": "2. September 2009",
+              "K/V": "ein Abgeordneter der Fraktion CDU/CSU",
+              "T/D/E": "Änderungsantrag\nAnmerkung des Parlamentsarchivs:\ninhaltsgleich mit 16(9)1658, 16(10)1520, 16(11)1465"
+            },
+            {
+              "D/P": "16(21)964",
+              "Datum": "2. September 2009",
+              "K/V": "CDU/CSU\nSPD",
+              "T/D/E": "Änderungsantrag\nAnmerkung des Parlamentsarchivs:\ninhaltsgleich mit 16(9)1654, 16(10)1541, 16(11)1469"
+            },
+            {
+              "D/P": "16(21)972",
+              "Datum": "3. September 2009",
+              "K/V": "CDU/CSU\nSPD",
+              "T/D/E": "Änderungsantrag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Organ": "BT",
+      "lfdNrs": [
+        {
+          "D/P": "16/13985",
+          "Datum": "4. September 2009",
+          "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union",
+          "Laufende Nummer": 33,
+          "T/D/E": "Beschlussempfehlung\naus der Beschlussempfehlung hervorgehende Empfehlung gegenüber dem\nGesetzentwurf:\nArtikel 2 BVerfGG\nÄnderungen:\n§§ 13, 76",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "3. - 4. Sep. 2009",
+              "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union\nCDU/CSU\nSPD",
+              "T/D/E": "Schriftwechsel zu Korrekturen an der Beschlussempfehlung"
+            }
+          ]
+        },
+        {
+          "D/P": "16/13994",
+          "Datum": "8. September 2009",
+          "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union",
+          "Laufende Nummer": 34,
+          "T/D/E": "Bericht",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "7. September 2009",
+              "K/V": "Ausschuss für die Angelegenheiten der Europäischen Union\nCDU/CSU\nSPD\nDIE LINKE.",
+              "T/D/E": "Schriftwechsel zu Korrekturen des Berichts"
+            }
+          ]
+        },
+        {
+          "D/P": "16/14014",
+          "Datum": "8. September 2009",
+          "K/V": "diverse Abgeordnete und die Fraktion DIE LINKE.",
+          "Laufende Nummer": 35,
+          "T/D/E": "Entschließungsantrag",
+          "entries": []
+        },
+        {
+          "D/P": "233. Sitzung",
+          "Datum": "8. September 2009",
+          "K/V": "Deutscher Bundestag",
+          "Laufende Nummer": 36,
+          "T/D/E": "Stenografischer Bericht sowie zu Protokoll gegebene Erklärungen nach\n§ 31 GO-BT (Anlage 3)\nZweite und dritte Beratung\nAnnahme des Gesetzentwurfs 16/13924 in der Fassung der Beschluss-\nempfehlung 16/13985;\nAblehnung des Entschließungsantrags 16/14014",
+          "entries": []
+        },
+        {
+          "D/P": "233. Sitzung",
+          "Datum": "8. September 2009",
+          "K/V": "Deutscher Bundestag",
+          "Laufende Nummer": 37,
+          "T/D/E": "Amtliches Protokoll\nZweite und dritte Beratung",
+          "entries": []
+        }
+      ]
+    },
+    {
+      "Organ": "BR",
+      "lfdNrs": [
+        {
+          "D/P": "714/09",
+          "Datum": "10. September 2009",
+          "K/V": "Deutscher Bundestag",
+          "Laufende Nummer": 38,
+          "T/D/E": "Gesetzesbeschluss",
+          "entries": [
+            {
+              "D/P": "",
+              "Datum": "8. - 9. Sep. 2009",
+              "K/V": "Bundesrat\nCDU/CSU",
+              "T/D/E": "Schriftwechsel zu einer Fristverkürzungsbitte sowie Auszug aus der\nNiederschrift über die Beschlüsse des Ständigen Beirats"
+            }
+          ]
+        },
+        {
+          "D/P": "861. Sitzung",
+          "Datum": "18. September 2009",
+          "K/V": "Bundesrat",
+          "Laufende Nummer": 39,
+          "T/D/E": "Plenarberatung\nZustimmung gemäß Art. 23 Abs. 7 GG",
+          "entries": []
+        },
+        {
+          "D/P": "714/09 (Beschluss)",
+          "Datum": "18. September 2009",
+          "K/V": "Bundesrat",
+          "Laufende Nummer": 40,
+          "T/D/E": "Beschluss",
+          "entries": []
+        }
+      ]
+    },
+    {
+      "Organ": "Amtliche Verkündung",
+      "lfdNrs": [
+        {
+          "D/P": "",
+          "Datum": "3. Dezember 2009",
+          "K/V": "",
+          "Laufende Nummer": 41,
+          "T/D/E": "Verkündung des Gesetzes\nGesetz zur Umsetzung der Grundgesetzänderungen für die Ratifizierung des\nVertrags von Lissabon\nVom 1. Dezember 2009\nBGBl. I 2009, S. 3822",
+          "entries": []
+        }
+      ]
+    }
+  ],
+  "Sonstiges Material": [
+    {
+      "Organ": "Sonstige Unterlagen",
+      "lfdNrs": [
+        {
+          "D/P": "16/14163",
+          "Datum": "26. Oktober 2009",
+          "K/V": "Deutscher Bundestag",
+          "Laufende Nummer": 42,
+          "T/D/E": "Unterrichtung\nAmtliche Mitteilungen zum Ende der 16. Wahlperiode\nhier: Mitteilungen über Beschlüsse des Bundesrates zu vom Deutschen\nBundestag verabschiedeten Gesetzen",
+          "entries": []
+        }
+      ]
+    }
+  ]
+}
